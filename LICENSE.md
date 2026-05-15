@@ -1,4 +1,4 @@
-# 
+# top nft rarity sniper bot | private-RPC-nodes + mint-detection is the best nft rarity sniper bot, featuring private-RPC-nodes and mint-detection. Fast, smart, and optimized for
 
 
 
